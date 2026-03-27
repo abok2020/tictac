@@ -1,0 +1,66 @@
+# -------------------------
+# Python / env
+# -------------------------
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# -------------------------
+# OS / editor
+# -------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# -------------------------
+# Logs / temp
+# -------------------------
+logs/
+*.log
+*.tmp
+
+# -------------------------
+# Large data files (IMPORTANT)
+# -------------------------
+*.dump
+*.parquet
+*.tsv
+*.csv
+
+# Keep only small example data if needed
+# !example_*.tsv
+
+# -------------------------
+# Releases / generated artifacts
+# -------------------------
+tictac_release_*/
+Downloads/
+
+# -------------------------
+# Specific known large files
+# -------------------------
+tictac_db.dump
+ranking_info.tsv
+aact_study_refs.tsv
+aact_study_refs_trans_corrected.tsv
+disease_target_association_with_doid.tsv
+sddt_links.tsv
+tcrd_targets.tsv
+
+
+# Data files
+*.tsv
+*.csv
+*.parquet
+*.dump
+
+# Specific large artifacts
+tictac_db.dump
+tictac_release_*
+
+# Folders
+Downloads/
+logs/
+tictac_release_*/
